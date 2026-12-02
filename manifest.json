@@ -1,0 +1,11 @@
+{
+	"id": "bases-sprint-velocity",
+	"name": "Bases Sprint Velocity",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Agile sprint burndown, story-point velocity, and cycle-time tracker directly over Bases task boards with Pro retrospective and multi-sprint export.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
